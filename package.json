@@ -1,0 +1,13 @@
+{
+  "name": "git-training-example",
+  "version": "1.0.0",
+  "description": "Example project for Git training",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Running tests...\" && exit 0",
+    "start": "node src/index.js"
+  },
+  "keywords": ["git", "training"],
+  "author": "Git Trainer",
+  "license": "MIT"
+}
